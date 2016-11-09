@@ -5,7 +5,7 @@ Necesitan iniciar sesión en Google
 https://drive.draw.io/#G0B7v5CF8QrgMjaE9qdU1qUFFCelE
 
 
-## Diagrama de clases
+## Diagrama de estados
 
 Necesitan iniciar sesión en Google
 
