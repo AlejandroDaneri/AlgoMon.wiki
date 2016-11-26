@@ -1,0 +1,5 @@
++ [Buscador de sonidos 1](http://www.freesound.org/)
++ [Buscador de sonidos 2](http://www.soundboard.com/)
++ [Buscador de sonidos 3](https://audiojungle.net/search?utf8=%E2%9C%93&referrer=search&view=list&category=sound&include_pro_affiliated=true)
++ [Buscador de sonidos 4](http://www.flashkit.com/soundfx/)
++ [Sonidos del pokemon](http://www.mediafire.com/file/eskpufd23k65tt6/efectos_de_sonido.zip)
