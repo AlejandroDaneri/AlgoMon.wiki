@@ -3,4 +3,5 @@
 + [Buscador de sonidos 2](http://www.flashkit.com/soundfx/)
 + [Buscador de sonidos 3](http://www.freesound.org/)
 + [Buscador de sonidos 4](http://www.soundboard.com/)
++ [Mas sonidos del pokemon](http://downloads.khinsider.com/game-soundtracks/album/pokemon-gameboy-sound-collection)
 
